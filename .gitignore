@@ -1,0 +1,25 @@
+# Vocabulary downloads (large files, not for version control)
+data/
+
+# DuckDB binary databases
+*.duckdb
+*.duckdb.wal
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Nextflow
+.nextflow/
+.nextflow.log*
+work/
+results/
+
+# OS
+.DS_Store
+Thumbs.db
